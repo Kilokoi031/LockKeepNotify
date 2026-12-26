@@ -1,0 +1,1 @@
+-keep class com.kilokoi.lockkeepnotify.Main { *; }

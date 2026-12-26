@@ -1,0 +1,39 @@
+LockKeepNotify
+==============
+
+This module is a standalone extraction of the "锁屏界面保留通知" feature
+(lockscreen_keep_notifications_enabled) from HyperLight.
+
+Source of the feature
+---------------------
+HyperLight (com.kiminonawa.HyperLight, "LiquidGlass", v1.2.6 API-102)
+  - The preference key, the KeyguardNotificationVisibilityProviderImpl /
+    NotificationEntry.mSbn.mHasShownAfterUnlock hook chain and the setting text
+    are taken from that module.
+
+Reference / cross-check
+-----------------------
+HyperChanger (btm_m) — https://github.com/ (AGPL-3.0-or-later)
+  - Its NotificationHooks.kt implements the same "keep notifications" hook and
+    was used to confirm the class / method / field names on HyperOS 4.
+
+Code carried over (adapted)
+---------------------------
+  app/src/main/java/com/kilokoi/lockkeepnotify/Xp.java
+    - Reflection / hook helper subset, adapted from FodAfterFace's Xp.java
+      (AGPL-3.0-only), which is itself based on HyperMusicCover-Enhanced
+      (Copyright (C) 2026 Lewewe, AGPL-3.0-only) and HyperMusicCover
+      (Copyright (C) 2026 zyl6932, AGPL-3.0-only).
+  app/src/main/java/com/kilokoi/lockkeepnotify/SettingsActivity.kt
+    - miuix settings page layout, following the FodAfterFace module.
+
+Licensing
+---------
+This module as a whole is distributed under AGPL-3.0-only (see LICENSE).
+
+The modern Xposed API (io.github.libxposed:api) is compile-only and not bundled.
+
+Third-party dependencies bundled into the APK
+---------------------------------------------
+  miuix (top.yukonga.miuix.kmp, compose-miuix-ui/miuix), Apache-2.0.
+  Jetpack Compose / androidx (The Android Open Source Project), Apache-2.0.

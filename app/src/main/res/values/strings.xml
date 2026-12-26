@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">锁屏保留通知</string>
+    <string name="xposed_description">解锁后锁屏通知依然保留。提取自 HyperLight 的「锁屏界面保留通知」功能。</string>
+    <string name="page_title">锁屏保留通知</string>
+    <string name="settings_title">锁屏界面保留通知</string>
+    <string name="settings_desc">解锁后锁屏通知依然保留</string>
+    <string name="settings_note">需要 HyperOS 4 + LSPosed(API 102)，仅作用于系统界面。修改后立即生效；如未生效，请点下方重启系统界面。</string>
+    <string name="restart_title">重启系统界面</string>
+    <string name="restart_desc">需要 root 权限</string>
+    <string name="hide_icon_title">隐藏桌面图标</string>
+    <string name="hide_icon_desc">隐藏后可从 LSPosed 管理器打开设置</string>
+    <string name="restart_ok">已发送重启指令</string>
+    <string name="restart_fail">重启失败，请确认已授予 root 权限</string>
+    <string name="back">返回</string>
+    <string-array name="xposedscope">
+        <item>com.android.systemui</item>
+    </string-array>
+</resources>
